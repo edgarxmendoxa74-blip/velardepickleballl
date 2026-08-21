@@ -17,6 +17,8 @@ export default defineConfig({
     environment: 'jsdom',
     globals: true,
     setupFiles: ['./vitest.setup.ts'],
+    // Disable native Node 25+ Web Storage to avoid conflicts with jsdom's localStorage
+    execArgv: ['--no-webstorage'],
     include: ['src/**/*.{test,spec}.{ts,tsx}'],
     exclude: ['e2e/**', 'node_modules/**'],
     coverage: {
