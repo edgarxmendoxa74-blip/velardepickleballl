@@ -1,6 +1,6 @@
 -- Create admin staff account for Baseline Pickleball Club
--- Email: admin@pickle.com
--- Password: admin123
+-- Email: admin@hassypickleball.com
+-- Password: Hassy2024!
 
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";
 
@@ -35,7 +35,7 @@ BEGIN
         '00000000-0000-0000-0000-000000000000',
         'authenticated',
         'authenticated',
-        'admin@pickle.com',
+        'admin@hassypickleball.com',
         hashed_pw,
         NOW(),
         '{"provider":"email","providers":["email"]}',
@@ -64,7 +64,7 @@ BEGIN
     ) VALUES (
         gen_random_uuid(),
         new_user_id,
-        format('{"sub":"%s","email":"%s"}', new_user_id::text, 'admin@pickle.com')::jsonb,
+        format('{"sub":"%s","email":"%s"}', new_user_id::text, 'admin@hassypickleball.com')::jsonb,
         'email',
         new_user_id::text,
         NOW(),

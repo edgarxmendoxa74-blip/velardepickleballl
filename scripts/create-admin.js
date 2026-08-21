@@ -32,8 +32,8 @@ if (!SUPABASE_URL || !SERVICE_KEY) {
   process.exit(1);
 }
 
-const ADMIN_EMAIL = 'admin@pickle.com';
-const ADMIN_PASSWORD = 'admin123';
+const ADMIN_EMAIL = 'admin@hassypickleball.com';
+const ADMIN_PASSWORD = 'Hassy2024!';
 const CLUB_ID = '00000000-0000-4000-8000-000000000001';
 
 async function createAdminUser() {

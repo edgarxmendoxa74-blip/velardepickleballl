@@ -1,14 +1,14 @@
 -- ============================================================================
 -- ADD ADMIN STAFF RECORD
 -- ============================================================================
--- Run this AFTER creating the user admin@pickle.com in Supabase Dashboard
+-- Run this AFTER creating the user admin@hassypickleball.com in Supabase Dashboard
 --
 -- Steps:
 -- 1. Go to Supabase Dashboard → Authentication → Users
 -- 2. Click "Add user" → "Create new user"
 -- 3. Enter:
---    Email: admin@pickle.com
---    Password: admin123
+--    Email: admin@hassypickleball.com
+--    Password: Hassy2024!
 --    ✓ Auto Confirm User (check this box!)
 -- 4. Click "Create user"
 -- 5. Run this SQL script
@@ -52,15 +52,15 @@ END;
 $$;
 
 -- Run this to create/update the admin staff record:
-SELECT add_admin_staff('admin@pickle.com');
+SELECT add_admin_staff('admin@hassypickleball.com');
 
 -- ============================================================================
 -- If successful, you'll see a message like:
 -- ✅ SUCCESS: Admin staff record created for user [UUID]. You can now sign in!
 --
 -- Then go to: http://localhost:3000/staff/sign-in
--- Email: admin@pickle.com
--- Password: admin123
+-- Email: admin@hassypickleball.com
+-- Password: Hassy2024!
 -- ============================================================================
 
 

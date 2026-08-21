@@ -15,7 +15,7 @@ SELECT
         ELSE '❌ Not Confirmed'
     END as status
 FROM auth.users
-WHERE email = 'admin@pickle.com';
+WHERE email = 'admin@hassypickleball.com';
 
 -- 2. Check if staff record exists
 SELECT 
@@ -28,7 +28,7 @@ SELECT
     u.email
 FROM staff s
 JOIN auth.users u ON u.id = s.user_id
-WHERE u.email = 'admin@pickle.com';
+WHERE u.email = 'admin@hassypickleball.com';
 
 -- 3. Check club exists
 SELECT id, name, slug FROM clubs WHERE id = '00000000-0000-4000-8000-000000000001';
@@ -37,7 +37,7 @@ SELECT id, name, slug FROM clubs WHERE id = '00000000-0000-4000-8000-00000000000
 -- EXPECTED RESULTS:
 -- 
 -- Query 1 should show: 
---   - User with email admin@pickle.com
+--   - User with email admin@hassypickleball.com
 --   - Status: ✅ Confirmed
 --
 -- Query 2 should show:

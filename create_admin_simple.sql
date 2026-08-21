@@ -1,4 +1,4 @@
--- Simple script to add admin@pickle.com to staff table
+-- Simple script to add admin@hassypickleball.com to staff table
 -- Run this in Supabase Dashboard → SQL Editor
 -- Or copy the INSERT statement below
 
@@ -27,7 +27,7 @@ BEGIN
     -- Check if user already exists
     SELECT id INTO existing_user_id
     FROM auth.users
-    WHERE email = 'admin@pickle.com';
+    WHERE email = 'admin@hassypickleball.com';
     
     IF existing_user_id IS NOT NULL THEN
         -- User exists, just add/update staff record
@@ -46,6 +46,6 @@ BEGIN
         RAISE NOTICE 'Staff record created/updated for user: %', new_user_id;
     ELSE
         -- User doesn't exist - you need to create it first via Supabase Auth
-        RAISE EXCEPTION 'User admin@pickle.com not found in auth.users. Please create it first via Supabase Dashboard → Authentication → Add User, then run this script again.';
+        RAISE EXCEPTION 'User admin@hassypickleball.com not found in auth.users. Please create it first via Supabase Dashboard → Authentication → Add User, then run this script again.';
     END IF;
 END $$;

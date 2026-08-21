@@ -7,8 +7,8 @@
 import { redirect } from 'next/navigation'
 import { createSupabaseServerClient } from '@/lib/supabase/server'
 
-const ADMIN_EMAIL = 'admin@pickle.com'
-const ADMIN_PASSWORD = 'admin123'
+const ADMIN_EMAIL = 'admin@hassypickleball.com'
+const ADMIN_PASSWORD = 'Hassy2024!'
 const CLUB_ID = '00000000-0000-4000-8000-000000000001'
 
 export default async function SetupAdminPage() {
